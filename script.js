@@ -1,4 +1,4 @@
-const apiKey = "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"; // 🔑 INSERT your Groq API key here
+const apiKey = "INSERT YOUR API KEY"; // 🔑 INSERT your Groq API key here
 
 const backgrounds = {
   happy: "url('https://wallpaperaccess.com/full/6497346.jpg')",
@@ -66,3 +66,4 @@ function playSong(songTitle) {
   player.width = "0";
   player.height = "0";
 }
+
