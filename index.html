@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🎵 VibeNest</title>
+  <link rel="icon" type="image/x-icon" href="Untitled design (1).png">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎵 VibeNest</h1>
+    <p>A cozy place where music and mood meet.</p>
+
+    <div class="mood-buttons">
+      <button onclick="getMoodContent('happy')">😊 Happy</button>
+      <button onclick="getMoodContent('sad')">😢 Sad</button>
+      <button onclick="getMoodContent('angry')">😠 Angry</button>
+      <button onclick="getMoodContent('relaxed')">😌 Relaxed</button>
+    </div>
+
+    <div class="results">
+      <h3>🎶 Suggested Song:</h3>
+      <p id="song"></p>
+      <h3>💬 Inspirational Quote:</h3>
+      <p id="quote"></p>
+    </div>
+
+    <iframe id="player" width="0" height="0" style="display: none;" allow="autoplay"></iframe>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
